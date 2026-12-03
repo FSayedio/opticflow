@@ -63,14 +63,16 @@ the moment flowspool is the only engine that writes the format.
 In the flowspool VM (`limactl shell flowspool`):
 
 ```bash
-pipx install git+https://github.com/FSayedio/opticflow.git
+pipx install opticflow
 ```
 
 Without pipx:
 
 ```bash
-python3 -m venv ~/.opticflow && ~/.opticflow/bin/pip install git+https://github.com/FSayedio/opticflow.git
+python3 -m venv ~/.opticflow && ~/.opticflow/bin/pip install opticflow
 ```
+
+The latest code from GitHub: `pipx install git+https://github.com/FSayedio/opticflow.git`.
 
 (Plain `pip` is refused on Debian: its Python is externally managed, PEP 668.)
 
@@ -188,7 +190,7 @@ the start line.
 - No real traffic here: tests use documentation addresses and `.example`
   names only.
 - The pictures above are drawn from nDPI's public sample captures, not anyone's
-  own traffic ([scripts/make_screenshots.py](scripts/make_screenshots.py)).
+  own traffic ([scripts/make_screenshots.py](https://github.com/FSayedio/opticflow/blob/main/scripts/make_screenshots.py)).
 - Don't attach captures or logs to issues.
 
 ## Development
@@ -201,8 +203,8 @@ python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
 
 Tested without an engine or VM: fake engine on a temp socket, fake dumpcap, and
 tests driving the real program through a pseudo-terminal.
-[DECISIONS.md](DECISIONS.md) has the details.
+[DECISIONS.md](https://github.com/FSayedio/opticflow/blob/main/DECISIONS.md) has the details.
 
 ## License
 
-[MIT](LICENSE), copyright 2026 Farhan Sayed.
+[MIT](https://github.com/FSayedio/opticflow/blob/main/LICENSE), copyright 2026 Farhan Sayed.

@@ -468,3 +468,20 @@ nDPI 6.0 sample pcaps ──sha256──▶ merged timeline ──flowspool-prob
 - Sources: SNAPSHOT-FORMAT.md https://github.com/FSayedio/flowspool/blob/main/SNAPSHOT-FORMAT.md ·
   nDPId https://github.com/utoni/nDPId · ntopng https://github.com/ntop/ntopng ·
   ndpiReader https://github.com/ntop/nDPI/tree/dev/example
+
+## 2026-12-03 · Releases on PyPI, as flowreel
+
+```text
+git tag v0.1.0 ─push─▶ release.yml: tag = __version__? ─▶ README links pinned to the tag
+                        ─▶ build + twine check --strict ─▶ tests on the built wheel
+                        ─▶ PyPI trusted publishing (environment "pypi")
+```
+
+| Choice | Why |
+| --- | --- |
+| trusted publishing, no API token | GitHub gives the job a short-lived identity for one upload; nothing secret is stored |
+| tag must equal `__version__` | a tag can't publish a different version by mistake |
+| README links absolute, pinned to the tag in the packaged copy | relative links break on PyPI; each release's page keeps its own pictures |
+| tests run on the built wheel | proves the package works as installed, not only from the checkout |
+
+- Source: PyPI trusted publishers https://docs.pypi.org/trusted-publishers/
