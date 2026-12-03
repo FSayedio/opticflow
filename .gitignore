@@ -1,0 +1,28 @@
+# Captures, text logs and snapshot recordings never go into the repository.
+# They contain real traffic. Only hand-written test data under tests/data/ is
+# tracked.
+*.pcap
+*.pcapng
+*.cap
+/*.txt
+*.jsonl
+!tests/data/*.jsonl
+captures/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
