@@ -9,6 +9,8 @@ import time
 import pytest
 from conftest import DATA, ROOT, line, local_interface, process_alive, snapshot_dict
 
+from opticflow import __version__
+
 SNAPSHOTS = DATA / "snapshots.jsonl"
 
 
@@ -38,7 +40,7 @@ def test_plain_tables_for_the_device_only():
     out = result.stdout.decode()
     assert result.returncode == 0, result.stderr
     assert "\x1b" not in out
-    assert out.startswith("opticflow 0.1.0 · device 192.0.2.10 · from standard input")
+    assert out.startswith(f"opticflow {__version__} · device 192.0.2.10 · from standard input")
     assert "bytes counted as whole frames" in out
     assert out.count("╭─") == 3
     assert "2026-01-01 00:00:10" in out and "00:00:20" in out

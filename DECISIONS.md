@@ -45,12 +45,12 @@ Each decision, why, and a public source for any fact it relies on.
 opticflow -i 192.0.2.10
 ```
 
-| ✓ Does | ✗ Does not |
-| --- | --- |
-| show one device's flows | show or capture a whole interface |
-| append a table every snapshot | redraw the screen (no full-screen mode) |
-| filter what is shown | change, block or slow traffic |
-| capture that device's packets | work out anything the engine did not report |
+What it does:
+
+- Shows one device's flows, and captures only that device's packets.
+- Appends a table for every snapshot, in the terminal's normal scrollback.
+- Filters what is shown.
+- Shows what the engine reports.
 
 - **Why one device:** the point is to watch one device on the test router; a
   whole-interface capture would include the VM and every other device.
@@ -485,3 +485,8 @@ git tag v0.1.0 ─push─▶ release.yml: tag = __version__? ─▶ README links
 | tests run on the built wheel | proves the package works as installed, not only from the checkout |
 
 - Source: PyPI trusted publishers https://docs.pypi.org/trusted-publishers/
+
+| Version | Date | Change |
+| --- | --- | --- |
+| 0.1.0 | 2026-12-03 | first release |
+| 0.1.1 | 2026-12-03 | README: "What it does" as a plain list |

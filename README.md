@@ -26,12 +26,12 @@ and [flowreel](https://github.com/FSayedio/flowreel) (replays captures).
 
 ## What it does
 
-| ✓ Does | ✗ Does not |
-| --- | --- |
-| show one device's flows, newest first | change, block or slow traffic |
-| filter them with two keys | label traffic itself (the engine does) |
-| save the view as text, the device's packets as pcap | show several devices at once |
-| read any engine that writes the [flowsnap format](https://github.com/FSayedio/flowspool/blob/main/SNAPSHOT-FORMAT.md) | need root |
+- Shows one device at a time: its flows, newest first.
+- Filters them with two keys.
+- Shows the labels the engine reports.
+- Saves the view as text, and that device's packets as pcap.
+- Reads any engine that writes the [flowsnap format](https://github.com/FSayedio/flowspool/blob/main/SNAPSHOT-FORMAT.md).
+- Runs as your own user, without root.
 
 ## Which engines it works with
 
@@ -176,7 +176,7 @@ the start line.
 
 ## Status and limitations
 
-- v0.1.0 · tried on Debian 13 arm64 with flowspool gateway mode and a phone on
+- v0.1.1 · tried on Debian 13 arm64 with flowspool gateway mode and a phone on
   the test router · CI on Linux and macOS, Python 3.10 and 3.13
 - one device per run (run two copies for two)
 - a lease renewal can change the address; opticflow warns when flows stop
